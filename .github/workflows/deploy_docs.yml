@@ -10,6 +10,7 @@ env:
 
 jobs:
   build:
+    environment: release
     permissions:
       contents: read
     runs-on: ubuntu-latest
